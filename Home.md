@@ -1,6 +1,6 @@
 # 目录
 + [简介](#简介)
-+ 作者的话
++ [作者的话](https://github.com/Xcube-Studio/FluentCore/wiki/作者的话)
 + 如何调用FluentCore来启动游戏
 + 如何调用FluentCore来补全游戏文件
 + 如何调用FluentCore来实现验证和外置登录
